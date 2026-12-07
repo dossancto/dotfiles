@@ -3,3 +3,4 @@ qutebrowser/qsettings/QtProject.conf
 qutebrowser/quickmarks
 fish/completions/pam.fish
 glide/glide
+fish/conf.d
