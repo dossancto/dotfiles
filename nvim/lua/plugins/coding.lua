@@ -1,22 +1,22 @@
 return {
-	-- {
-	-- 	'nvim-treesitter/nvim-treesitter',
-	-- 	lazy = false,
-	-- 	event = { 'BufReadPost', 'BufNewFile' },
-	-- 	opts = {
-	-- 		auto_install = true,
-	-- 		highlight = {
-	-- 			enable = true,
-	-- 			additional_vim_regex_highlighting = false,
-	-- 		},
-	-- 	},
-	-- 	build = ':TSUpdate',
-	-- 	dependencies = {
-	-- 		-- auto load
-	-- 		-- 'nvim-treesitter/nvim-treesitter-refactor',
-	-- 		'HiPhish/rainbow-delimiters.nvim',
-	-- 	},
-	-- },
+	{
+		'nvim-treesitter/nvim-treesitter',
+		lazy = false,
+		event = { 'BufReadPost', 'BufNewFile' },
+		opts = {
+			auto_install = true,
+			highlight = {
+				enable = true,
+				additional_vim_regex_highlighting = false,
+			},
+		},
+		build = ':TSUpdate',
+		dependencies = {
+			-- auto load
+			-- 'nvim-treesitter/nvim-treesitter-refactor',
+			'HiPhish/rainbow-delimiters.nvim',
+		},
+	},
 	{
 		'echasnovski/mini.pairs',
 		event = 'VeryLazy',
